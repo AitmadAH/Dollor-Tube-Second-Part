@@ -1,0 +1,152 @@
+/* ===== Reset ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+
+body {
+    width: 350px;
+    min-height: 420px;
+
+    background: #0f172a;
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Container ===== */
+
+.container {
+    padding: 20px;
+}
+
+/* ===== Heading ===== */
+
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* ===== Paragraph ===== */
+
+p {
+    text-align: center;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+/* ===== Buttons ===== */
+
+button {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-bottom: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* ===== Hover ===== */
+
+button:hover {
+
+    background: #1d4ed8;
+
+}
+
+/* ===== Current Page Card ===== */
+
+.info-card{
+
+    background:#1e293b;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+}
+
+.info-card h3{
+
+    color:#38bdf8;
+
+    margin-bottom:10px;
+
+}
+
+.info-card p{
+
+    text-align:left;
+
+    margin-bottom:8px;
+
+    font-size:13px;
+
+    word-break:break-word;
+
+}
+
+textarea{
+
+    width:100%;
+
+    margin-top:10px;
+
+    background:#0f172a;
+
+    color:white;
+
+    border:1px solid #334155;
+
+    border-radius:10px;
+
+    padding:10px;
+
+    resize:none;
+
+    font-size:12px;
+
+}
+
+textarea{
+
+    width:100%;
+
+    margin-top:10px;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    background:#111827;
+
+    color:white;
+
+    border:1px solid #334155;
+
+    resize:none;
+
+    font-size:12px;
+
+}

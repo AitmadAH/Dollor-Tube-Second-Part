@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "ContentIQ",
+  "description": "AI-powered social media content analyzer.",
+  "version": "1.0.0",
+
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "ContentIQ"
+  },
+
+  "background": {
+    "service_worker": "background/background.js"
+  },
+
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs",
+    "sidePanel"
+  ],
+
+  "host_permissions": [
+    "https://*.facebook.com/*",
+    "https://*.instagram.com/*",
+    "https://*.linkedin.com/*",
+    "https://*.youtube.com/*",
+    "https://*.tiktok.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.facebook.com/*",
+        "https://*.instagram.com/*",
+        "https://*.linkedin.com/*",
+        "https://*.youtube.com/*",
+        "https://*.tiktok.com/*"
+      ],
+      "js": [
+        "content_scripts/content.js"
+      ]
+    }
+  ]
+}

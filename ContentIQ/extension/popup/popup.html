@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContentIQ</title>
+
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ContentIQ</h1>
+
+        <p>AI Powered Content Analysis</p>
+
+        <div class="info-card">
+
+            <h3>Current Page</h3>
+
+            <p><strong>Platform:</strong> <span id="platform">Loading...</span></p>
+
+            <p><strong>Title:</strong> <span id="pageTitle">Loading...</span></p>
+
+            <p><strong>URL:</strong> <span id="pageURL">Loading...</span></p>
+
+            <p><strong>Status:</strong> <span id="status">Checking...</span></p>
+
+            <hr>
+
+            <h3>Visible Text</h3>
+
+            <textarea
+            id="visibleText"
+            rows="8"
+            readonly></textarea>
+
+            <hr>
+
+            <h3>Page Preview</h3>
+
+            <textarea id="visibleText" rows="10" readonly></textarea>
+
+            <hr>
+
+            <h3>Extension Status</h3>
+
+            <p><strong>Version:</strong> <span id="version">1.0.0</span></p>
+
+            <p><strong>State:</strong> <span id="extensionState">Ready ✅</span></p>
+
+            <p><strong>Analyzer:</strong> <span id="currentAnalyzer">None</span></p>
+
+        </div>
+
+        <button id="analyzePost">
+            Analyze Current Post
+        </button>
+
+        <button id="analyzeProfile">
+            Analyze Creator Profile
+        </button>
+
+        <button id="openSidePanel">
+            Open Dashboard
+        </button>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>
